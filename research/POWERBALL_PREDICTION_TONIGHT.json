@@ -1,0 +1,58 @@
+{
+  "game": "POWERBALL",
+  "prediction_id": "PB369-38034ed6",
+  "timestamp": "2025-12-10T06:57:16.045119",
+  "drawing_date": "2025-12-10",
+  "white_balls": [
+    6,
+    39,
+    45,
+    48,
+    63
+  ],
+  "powerball": 15,
+  "method": "Pure 3-6-9 (Tesla Vortex)",
+  "all_methods": {
+    "pure_369": {
+      "whites": [
+        6,
+        39,
+        45,
+        48,
+        63
+      ],
+      "powerball": 15
+    },
+    "balanced": {
+      "whites": [
+        11,
+        15,
+        18,
+        24,
+        66
+      ],
+      "powerball": 3
+    },
+    "crsm": {
+      "whites": [
+        24,
+        40,
+        42,
+        67,
+        68
+      ],
+      "powerball": 22
+    }
+  },
+  "digital_roots": {
+    "whites": [
+      6,
+      3,
+      9,
+      3,
+      9
+    ],
+    "powerball": 6
+  },
+  "sha256": "38034ed634f39bcc8919f515285606238f7c49c2730e812a21d2b22bb5fe3c04"
+}
